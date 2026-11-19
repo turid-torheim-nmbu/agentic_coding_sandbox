@@ -1,0 +1,21 @@
+{
+  "name": "Sandbox for agentic coding with Python",
+  "image": "mcr.microsoft.com/devcontainers/python:3.14",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "github.copilot",
+        "github.copilot-chat"
+      ],
+      "settings": {
+        "chat.agent.maxRequests": 10,
+        "chat.tools.global.autoApprove": false,
+        "chat.tools.urls.autoApprove": false,
+        "python.testing.pytestEnabled": true
+      }
+    }
+  },
+  "postCreateCommand": "pip install pytest pydantic numpy pandas"
+}
